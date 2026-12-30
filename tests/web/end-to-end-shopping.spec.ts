@@ -32,7 +32,7 @@ test('End-to-End Shopping Flow @master @e2e @web', async ({ homePage, registerPa
     await test.step('1) Open the application', async () => {
         await homePage.navigateTo(process.env.WEB_APP_URL || 'http://localhost/opencart/upload/');
     });
-
+    
     await test.step('2) Register a new customer', async () => {
         await homePage.clickMyAccount();
         await homePage.clickRegister();
